@@ -49,13 +49,13 @@ window.SITE = {
       type: "card",
       icon: "telegram",
     },
-    //{
-    //  title: "Написати мені",
-    //  subtitle: "hello@email.com",
-    //  href: "mailto:hello@email.com",
-    //  type: "card",
-    //  icon: "mail",
-    //},
+    {
+      title: "Реклама та співпраця",
+      subtitle: "Пиши на пошту",
+      href: "mailto:promo@datsky.online",
+      type: "card",
+      icon: "mail",
+    },
   ],
 
   // Іконки соцмереж унизу (компактний ряд).
