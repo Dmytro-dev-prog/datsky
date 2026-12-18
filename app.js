@@ -70,7 +70,7 @@ function render() {
     const a = document.createElement("a");
     a.className = "soc";
     a.href = x.href;
-    a.target = "_blank";
+    a.target = x.href.startsWith("mailto:") ? "_self" : "_blank";
     a.rel = "noopener noreferrer";
     a.title = x.name;
     a.setAttribute("aria-label", x.name);

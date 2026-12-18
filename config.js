@@ -65,6 +65,7 @@ window.SITE = {
     { name: "Twitch", href: "https://www.twitch.tv/datsky044", icon: "twitch", enabled: true },
     { name: "Telegram", href: "https://t.me/datsky_live", icon: "telegram", enabled: true },
     { name: "TikTok", href: "https://tiktok.com/@datsky044", icon: "tiktok", enabled: true },
+    { name: "Реклама та співпраця", href: "mailto:promo@datsky.online", icon: "mail", enabled: true },
     { name: "YouTube", href: "https://youtube.com/@YOUR_CHANNEL", icon: "youtube", enabled: false },
     { name: "Threads", href: "https://threads.net/@YOUR_USERNAME", icon: "threads", enabled: false },
     { name: "Facebook", href: "https://facebook.com/YOUR_USERNAME", icon: "facebook", enabled: false },
